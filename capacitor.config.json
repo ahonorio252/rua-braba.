@@ -1,0 +1,11 @@
+{
+  "appId": "com.ruabraba.game",
+  "appName": "Rua Braba",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
